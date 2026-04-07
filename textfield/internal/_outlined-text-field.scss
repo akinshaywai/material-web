@@ -30,7 +30,7 @@
 
   :host {
     // Only use the logical properties.
-    $tokens: map.remove($tokens, 'container-shape');
+    $tokens: map.remove($tokens, 'container-shape', 'field-sizing');
     @each $token, $value in $tokens {
       --_#{$token}: #{$value};
     }
